@@ -25,7 +25,7 @@
         "deepseek-php/deepseek-php-client": "^2.1",
         "jbuncle/php-vadersentiment": "^1.0",
         "amirsarhang/instagram-php-sdk": "^4.0",
-        "atymic/twitter": "^3.0",
+        "atymic/twitter": "^3.5",
         "googleads/google-ads-php": "^27.0"
     },
     "autoload": {
